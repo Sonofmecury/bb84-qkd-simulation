@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Simulating BB84 Quantum Key Distribution under Eavesdropping and Channel Noise"
+abstract: >-
+  A reproducible Qiskit-backed BB84 simulation with intercept-resend eavesdropper and depolarising channel noise, validated against analytic results. Demonstrates the 25%% QBER eavesdropping signature and the ~11%% Shor-Preskill detection threshold. Paper 4 of the Secure Systems in the Quantum Era portfolio.
+type: software
+authors:
+  - family-names: "Muhammad"
+    given-names: "Abdulrazaq Mukhtar"
+    # orcid: "https://orcid.org/YOUR-ORCID-HERE"  # add after registering at orcid.org
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.20703651
+    description: "Zenodo archive (code + paper)"
+repository-code: "https://github.com/Sonofmecury/bb84-qkd-simulation"
+keywords:
+  - quantum-key-distribution
+  - bb84
+  - quantum-cryptography
+  - qiskit
+  - quantum-computing
+  - simulation
+  - eavesdropping
+license: MIT
+version: "1.0.0"
+date-released: "2026-06-17"
