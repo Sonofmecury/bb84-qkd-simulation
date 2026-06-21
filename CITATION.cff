@@ -1,26 +1,33 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite it as below."
-title: "Simulating BB84 Quantum Key Distribution under Eavesdropping and Channel Noise"
+message: "If you use this work or its results, please cite it as below."
+title: "A Reproducible BB84 Quantum Key Distribution Simulator: Validation under Eavesdropping and Channel Noise"
 abstract: >-
-  A reproducible Qiskit-backed BB84 simulation with intercept-resend eavesdropper and depolarising channel noise, validated against analytic results. Demonstrates the 25%% QBER eavesdropping signature and the ~11%% Shor-Preskill detection threshold. Paper 4 of the Secure Systems in the Quantum Era portfolio.
+  We build an open BB84 quantum-key-distribution simulator with an
+  intercept-resend eavesdropper and a noisy channel, and confirm that it
+  reproduces the protocol's analytic behaviour to within statistical error.
+  Single-qubit measurement statistics are computed with Qiskit and a
+  vectorised Monte Carlo runs the protocol over long keys. An
+  intercept-resend adversary is detectable once it taps more than ~44% of
+  the qubits, where the secure key rate falls to zero. All code, tests,
+  and benchmarks are released.
 type: software
 authors:
   - family-names: "Muhammad"
     given-names: "Abdulrazaq Mukhtar"
-    # orcid: "https://orcid.org/YOUR-ORCID-HERE"  # add after registering at orcid.org
-identifiers:
-  - type: doi
-    value: 10.5281/zenodo.20703651
-    description: "Zenodo archive (code + paper)"
-repository-code: "https://github.com/Sonofmecury/bb84-qkd-simulation"
+    orcid: "https://orcid.org/0009-0002-2648-6283"
 keywords:
-  - quantum-key-distribution
-  - bb84
-  - quantum-cryptography
-  - qiskit
-  - quantum-computing
-  - simulation
+  - quantum key distribution
+  - BB84
+  - QKD
+  - Qiskit
   - eavesdropping
+  - quantum bit error rate
+  - QBER
+  - post-quantum cryptography
+  - reproducibility
+  - simulation
 license: MIT
 version: "1.0.0"
-date-released: "2026-06-17"
+date-released: "2026-06-13"
+doi: "10.5281/zenodo.20703650"
+repository-code: "https://github.com/Sonofmecury/bb84-qkd-simulation"
